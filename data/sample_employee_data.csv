@@ -1,0 +1,26 @@
+Age,Attrition,BusinessTravel,DailyRate,Department,DistanceFromHome,Education,EmployeeNumber,EnvironmentSatisfaction,Gender,HourlyRate,JobInvolvement,JobLevel,JobRole,JobSatisfaction,MaritalStatus,MonthlyIncome,MonthlyRate,NumCompaniesWorked,OverTime,PercentSalaryHike,PerformanceRating,RelationshipSatisfaction,StockOptionLevel,TotalWorkingYears,TrainingTimesLastYear,WorkLifeBalance,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,YearsWithCurrManager
+41,No,Travel_Rarely,1102,Sales,1,2,1,2,Female,94,3,2,Sales Executive,4,Single,5993,19479,8,Yes,11,3,1,0,8,0,1,6,4,0,5
+49,No,Travel_Frequently,279,Research & Development,8,1,2,3,Male,61,2,2,Research Scientist,2,Married,5130,24907,1,No,23,4,4,1,10,3,3,10,7,1,7
+37,Yes,Travel_Rarely,1373,Research & Development,2,2,4,4,Male,92,2,1,Laboratory Technician,3,Single,2090,2396,6,Yes,15,3,2,0,7,3,3,0,0,0,0
+33,No,Travel_Frequently,1392,Research & Development,3,4,5,4,Female,56,3,1,Research Scientist,3,Married,2909,23159,1,Yes,11,3,3,0,8,3,3,8,7,3,0
+27,No,Travel_Rarely,591,Research & Development,2,1,7,1,Male,40,3,1,Laboratory Technician,2,Married,3468,16632,9,No,12,3,4,1,6,3,3,2,2,2,2
+32,No,Travel_Frequently,1005,Research & Development,2,2,8,4,Male,79,3,1,Laboratory Technician,4,Single,3068,11864,0,No,13,3,3,0,8,2,2,7,7,3,6
+59,No,Travel_Rarely,1324,Research & Development,3,3,10,3,Female,81,4,2,Laboratory Technician,1,Married,2670,9964,4,Yes,20,4,1,2,12,3,2,1,0,0,0
+30,No,Travel_Rarely,1358,Research & Development,24,1,11,4,Male,67,3,1,Laboratory Technician,3,Divorced,2693,13335,1,No,22,4,2,1,1,2,3,1,0,0,0
+38,No,Travel_Frequently,216,Research & Development,23,3,12,4,Male,44,2,3,Manufacturing Director,3,Single,9526,8787,0,No,21,4,2,0,10,2,3,9,7,1,8
+36,No,Travel_Rarely,1299,Research & Development,27,3,13,2,Male,94,3,2,Healthcare Representative,3,Married,5237,16577,6,No,13,3,3,2,17,3,2,7,7,7,7
+35,No,Travel_Rarely,809,Research & Development,16,3,14,3,Male,84,1,1,Laboratory Technician,4,Married,2426,17417,0,No,13,3,1,1,6,5,4,4,2,1,3
+29,No,Travel_Rarely,153,Research & Development,15,2,15,4,Male,49,2,1,Laboratory Technician,1,Single,2393,19957,0,No,18,4,3,1,8,4,4,5,2,0,3
+31,Yes,Travel_Rarely,670,Research & Development,26,3,16,2,Male,39,3,2,Laboratory Technician,3,Single,2315,12899,1,No,13,3,3,0,5,2,3,4,3,0,2
+34,No,Travel_Rarely,1346,Research & Development,19,4,17,4,Male,94,3,3,Manufacturing Director,1,Married,8620,21899,1,No,14,3,3,0,9,2,4,5,2,1,2
+28,Yes,Travel_Rarely,103,Research & Development,24,1,18,1,Male,23,3,1,Laboratory Technician,4,Single,2028,6246,1,Yes,11,3,1,0,4,4,3,1,0,0,0
+29,No,Travel_Rarely,1389,Research & Development,4,3,19,1,Female,90,4,1,Laboratory Technician,3,Single,2371,12170,1,No,16,3,1,1,9,5,3,5,4,1,3
+39,No,Travel_Rarely,1493,Sales,8,2,20,3,Male,80,2,1,Sales Executive,4,Single,2727,5315,8,No,12,3,3,1,7,1,3,5,2,2,2
+25,Yes,Travel_Rarely,1346,Research & Development,9,1,21,4,Male,35,2,1,Research Scientist,1,Single,2041,13947,1,Yes,13,3,2,1,1,4,2,1,1,0,0
+32,No,Travel_Rarely,1504,Sales,7,4,22,1,Male,35,3,1,Sales Executive,4,Married,2130,4846,1,No,11,3,1,0,5,2,4,4,3,0,3
+39,No,Travel_Rarely,496,Research & Development,23,4,23,2,Male,96,3,3,Research Director,4,Single,8260,2982,4,No,11,3,4,2,15,1,3,5,2,4,0
+27,No,Travel_Rarely,1112,Research & Development,16,1,24,3,Male,36,3,1,Laboratory Technician,2,Married,2833,12541,0,No,17,4,3,0,4,6,1,1,0,0,0
+49,No,Travel_Rarely,386,Human Resources,2,2,25,4,Male,87,1,1,Human Resources,4,Married,2343,9991,2,No,17,4,4,1,17,1,4,1,0,0,0
+34,No,Travel_Rarely,1273,Research & Development,3,1,26,2,Female,83,3,1,Laboratory Technician,2,Divorced,2042,2935,3,No,12,3,3,0,8,2,3,6,5,0,3
+41,No,Travel_Rarely,309,Research & Development,11,3,27,3,Female,30,3,2,Research Scientist,3,Divorced,6142,5977,5,No,12,3,4,0,15,1,2,9,8,0,7
+52,No,Travel_Rarely,1075,Research & Development,14,1,28,4,Male,71,4,2,Laboratory Technician,4,Married,2935,8196,1,No,18,4,1,1,28,1,3,4,2,1,2
